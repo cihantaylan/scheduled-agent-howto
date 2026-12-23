@@ -1,6 +1,6 @@
 # Zamanlanmış ajan mimarisi: LinkedIn ağ çalışması örneği
 
-Her gün aynı saatte çalışan, tarayıcıdaki oturumunuzu kullanan ve gelen mesajlara, yeni bağlantılara ve yeni davetlere hazırlık yapan bir LLM ajanı nasıl kurulur? Bu repo Windows Görev Zamanlayıcı, bir ajan CLI'si (örnek: Antigravity CLI, `agy`) ve Playwright MCP ile kurulan mimariyi anlatır.
+Her gün aynı saatte çalışan, tarayıcıdaki oturumunuzu kullanan ve gelen mesajlara, yeni bağlantılara ve yeni davetlere hazırlık yapan bir LLM ajanı nasıl kurulur? Bu repo Windows Görev Zamanlayıcı, bir ajan CLI'si (örnek: Antigravity CLI, `agy`) ve isteğe bağlı olarak Playwright MCP ile tarayıcı okuması kullanan mimariyi anlatır.
 
 Bir ürün değil, nasıl yapılır rehberidir. `example/` altındaki kod uydurma verilerle çalışır, LinkedIn'e bağlanmaz ve hiçbir şey göndermez.
 
@@ -14,7 +14,7 @@ Bir ürün değil, nasıl yapılır rehberidir. `example/` altındaki kod uydurm
 flowchart TD
     Z[Görev Zamanlayıcı] --> K[Koşucu<br/>run-agent.ps1]
     K --> T[Toplayıcı<br/>collect.mjs, salt okunur]
-    B[(Tarayıcı oturumu)] --> T
+    B[(Tarayıcı oturumu)] -->|Playwright MCP| T
     C[(Takip CSV)] --> T
     T -->|çıkış 0 + JSON| P[İstem = girdi JSON + şablon]
     T -->|çıkış 2: engel| X[Dur, logla]
@@ -75,6 +75,8 @@ example/run-agent.ps1      koşucu
 example/collect.mjs        toplayıcının karar mantığı
 example/source.sample.json uydurma sayfa verisi (tarayıcı okumasının yerine)
 example/tracking.sample.csv uydurma takip kaydı
+example/config.example.json yapılandırma örneği
+example/facts.sample.md    uydurma olgu kaynağı
 example/prompt.md          istem şablonu
 example/fake-agent.mjs     modelsiz deneme için sahte ajan
 example/collect.test.mjs   testler
