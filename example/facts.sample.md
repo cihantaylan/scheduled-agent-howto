@@ -1,0 +1,2 @@
+- Rol: Örnek Yazılım Mimarı
+- Doğrulanabilir iş: Örnek Kargo'nun takip servisini yeniden tasarladı.

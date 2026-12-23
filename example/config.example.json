@@ -1,0 +1,11 @@
+{
+  "sourceFile": "source.sample.json",
+  "trackingFile": "tracking.sample.csv",
+  "promptFile": "prompt.md",
+  "factsFile": "facts.sample.md",
+  "outDir": "out",
+  "windowDays": 3,
+  "dailyInviteLimit": 5,
+  "skipProfiles": ["https://example.com/in/do-not-contact"],
+  "agent": { "command": "node", "args": ["fake-agent.mjs", "{PROMPT}"] }
+}

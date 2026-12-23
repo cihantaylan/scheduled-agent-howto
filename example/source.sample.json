@@ -1,0 +1,17 @@
+{
+  "today": "2030-01-10",
+  "blocked": null,
+  "conversations": [
+    { "name": "Ada Kurgu", "profileUrl": "https://example.com/in/ada", "date": "2030-01-10", "messages": [
+      { "from": "me", "text": "Merhaba, ekibinizin yazısını okudum." },
+      { "from": "them", "text": "Teşekkürler, hangi konuda çalışıyorsunuz?" } ] },
+    { "name": "Umut Hayali", "profileUrl": "https://example.com/in/umut", "date": "2030-01-09", "messages": [
+      { "from": "me", "text": "Dün konuştuğumuz gibi perşembe uygunum." },
+      { "from": "them", "text": "Harika, görüşürüz." } ] }
+  ],
+  "connections": [
+    { "name": "Deniz Örnek", "title": "Mühendislik Müdürü, Örnek Lojistik", "profileUrl": "https://example.com/in/deniz", "date": "2030-01-09" },
+    { "name": "Ekin Deneme", "title": "CTO, Deneme A.Ş.", "profileUrl": "https://example.com/in/ekin", "date": "2030-01-09" }
+  ],
+  "sentToday": 2
+}

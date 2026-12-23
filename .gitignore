@@ -1,0 +1,5 @@
+node_modules/
+example/config.json
+example/out/
+*.log
+.env

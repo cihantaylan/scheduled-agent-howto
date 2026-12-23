@@ -1,0 +1,5 @@
+date,type,name,profileUrl,text
+2030-01-07,invite,Deniz Örnek,https://example.com/in/deniz,
+2030-01-07,invite,Ekin Deneme,https://example.com/in/ekin,
+2030-01-08,message,Ekin Deneme,https://example.com/in/ekin,"Merhaba, bağlantınız için teşekkürler."
+2030-01-08,message,Ada Kurgu,https://example.com/in/ada,"Merhaba, ekibinizin yazısını okudum."
